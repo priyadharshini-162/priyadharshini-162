@@ -18,9 +18,9 @@ I'm passionate about building responsive websites and web applications. I enjoy 
 
 ## 🛠️ Technical Skills
 
-- **Frontend:** HTML, CSS, JavaScript
+- **Frontend:** HTML, CSS, JavaScript, React
 - **Backend:** Python, PHP
-- **Database:** MySQL
+- **Database:** MySQL, SQL
 - **Tools:** Git, GitHub, VS Code
 
 ## 📂 My Projects
