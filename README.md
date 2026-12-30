@@ -44,7 +44,7 @@ I'm passionate about building responsive websites and web applications. I enjoy 
 ## 📫 Connect With Me
 
 - 🌐 Portfolio: https://priyadharshini-162.github.io/riyaa-portfolio/
-- 💼 LinkedIn: [Add your LinkedIn URL here](#)
+- 💼 LinkedIn: www.linkedin.com/in/priyadharshini162
 - 🐙 GitHub: https://github.com/priyadharshini-162
 
 ---
